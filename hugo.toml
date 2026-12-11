@@ -5,7 +5,7 @@ title = "Arwalk's blog"
 theme = "hugo-coder"
 
 [security.exec]
-allow = "asciidoctor"
+allow = ['^asciidoctor$', '^(dart-)?sass(-embedded)?$']
 
 [markup.highlight]
 style = "github-dark"
@@ -29,7 +29,7 @@ rouge-style = "monokai.sublime"
   colorScheme = "auto"
   hidecolorschemetoggle = false
 
-  # customCSS = ["css/custom.css"]
+  customCSS = ["css/custom.css"]
   # customSCSS = ["scss/custom.scss"]
   # customJS = ["js/custom.js"]
 
@@ -55,6 +55,12 @@ rouge-style = "monokai.sublime"
   icon = "fa-brands fa-github fa-2x"
   weight = 1
   url = "https://github.com/Arwalk/"
+
+[[params.social]]
+  name = "Alien"
+  icon = "icon-alien-egg"
+  weight = 2
+  url = "https://alien.arwalk.net/"
 
 [[params.social]]
   name = "RSS"

@@ -1,0 +1,8 @@
+/* Custom social icon: the Alien egg, used like a Font Awesome glyph */
+.icon-alien-egg {
+  display: inline-block;
+  height: 2em;
+  width: calc(2em * 158 / 232);
+  vertical-align: -0.25em;
+  background: url("/images/alien-egg.png") center / contain no-repeat;
+}
