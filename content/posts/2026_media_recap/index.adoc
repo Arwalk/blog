@@ -60,6 +60,16 @@ The game presents you a lot of options, a lot of choice, and probably a lot of f
 
 Maybe one of these days i'll give another chance to the game but for now, i'm not gonna recommend this game.
 
+=== https://store.steampowered.com/app/2005870/House_of_Necrosis/[House of Necrosis]
+
+image::house_of_necrosis.jpg[]
+
+A roguelike inspired by the first Resident Evil games. True roguelike, as in: turn based, grid based movement and combat. It has a bit of permanent upgrades to make the game easier from a run to another, but it mostly relies on you managing your loot from one game to another by storing some in the boxes at the checkpoints.
+
+It's honestly a good game, but i dropped it. I can't remember exactly why, but i remember vaguely that something a bit too unfair happened and that was a bit too much for me.
+
+I'll keep it around for when i'm motivated to finally finish it.
+
 === https://store.steampowered.com/app/1958220/WitchSpring_R/[Witchspring R]
 
 image::witchpsringr.jpg[]
