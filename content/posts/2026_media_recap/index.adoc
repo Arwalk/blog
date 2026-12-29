@@ -38,6 +38,16 @@ I liked it, but i won't replay it, even if that's supposed to be one of those ga
 
 A cute tower defense / incremental game. Took around 6 hours to finish it. It's a niche game, but chill and enjoyable. 
 
+=== https://store.steampowered.com/app/1450900/Desynced/[Desynced]
+
+image::desynced.jpg[]
+
+A factory automation game with some STR elements. It is a game that could be absolutely fantastic, but fails hard to be. It's an ok game, but not much more.
+
+Which is extremely sad because inside the game exists a scripting system based on graphical nodes for advanced logic, and also a simpler automation mode that works great too. Both of these elements of the game are really well made, and other automation games would benefit from studying it, but the game itself is extremely meh. Mostly tedious, hardly any satisfaction to upgrade the base...
+
+I wouldn't recommend playing it except if you're a hardcore fan of that kind of games.
+
 === https://store.steampowered.com/app/1958220/WitchSpring_R/[Witchspring R]
 
 image::witchpsringr.jpg[]
