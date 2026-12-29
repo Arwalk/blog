@@ -48,6 +48,18 @@ Which is extremely sad because inside the game exists a scripting system based o
 
 I wouldn't recommend playing it except if you're a hardcore fan of that kind of games.
 
+=== https://store.steampowered.com/app/2001070/Heart_of_the_Machine/[Heart of the Machine]
+
+image::heart_of_themachine.jpg[]
+
+This was the game that made me believe that Shadows of Forbidden Gods finally had a competitor. After 6 hours, i dropped it entirely. The game is simply badly designed. The interface is terrible to use, and more importantly, hear me out:
+
+You can softlock your game if you pick the wrong choice in the tutorial.
+
+The game presents you a lot of options, a lot of choice, and probably a lot of fun things. But i said the wrong thing in the tutorial and was locked out of the vast majority of the content. After struggling just to do anything for a few hours, i realized that something was too wrong in my game for it to be normal. After a few searched i learned that indeed, one of the choices given to you early in the game will lead you to not being able to progress in any meaningful way.
+
+Maybe one of these days i'll give another chance to the game but for now, i'm not gonna recommend this game.
+
 === https://store.steampowered.com/app/1958220/WitchSpring_R/[Witchspring R]
 
 image::witchpsringr.jpg[]
