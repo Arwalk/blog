@@ -5,9 +5,28 @@ draft: true
 
 This time I tried to do it all year so I don't forget too much stuff.
 
-== Video Games
+== Video Games : New Games
 
-=== Witchspring R
+=== https://store.steampowered.com/app/1959350/Homebody/[Homebody]
+
+image::homebody.jpg[]
+
+This is a game that I started at the end of 2025 and finished in january. A survival horror with fixed cameras angles, and no way to defend yourself.
+
+Starting the year with this game was a mistake, because it was, without a doubt, the best game i played all year. It's a game that obviously take inspiration from classics like Resident Evil, but also has a "old point & click" style reminiscent of a more serious Maniac Mansion.
+
+image::homebody_screen_1.jpg[]
+
+The game is about a character riddled with anxiety that goes with her old friends in an old house for a holiday. At some point in the night, 
+a killer with a knife appears and kills everybody, including your character. Except, your character reappears at the beginning of the night, and is now stuck in a time loop trying to avoid the death of her friends. The house has many secret doors, mysteries, and some events affect all future loops as the night goes by.
+
+I can't go any further into the plot. If you like horror games and a bit of puzzle, it is an absolute must-play. The whole design of the game will make you appreciate all the work that went into it. It also has one of the most interesting representation of social anxiety : there are often dialogue options for characters, and it is sometimes obvious what the character _wants_ to say, but can't. The last minutes of the game plays with that in a very clever way.
+
+image::homebody_screen_2.jpg[]
+
+Rating : play it now / 100
+
+=== https://store.steampowered.com/app/1958220/WitchSpring_R/[Witchspring R]
 
 image::witchpsringr.jpg[]
 
