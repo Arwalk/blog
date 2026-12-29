@@ -84,6 +84,20 @@ The art is absolutely fantastic, the narration is great, with a lot of details. 
 
 It is a very rewarding game to focus on, with a nicely done pace and rhythm. If you enjoyed Cultist Simulator (you should), it's a guaranteed hit. Else, if you're open for something different and relatively short (15 hours to end it 100%, probably half the time if you just rush), go for it!
 
+=== https://store.steampowered.com/app/1461910/Rogue_Command/[Rogue Command]
+
+image::rogue_command.jpg[]
+
+Someone decided to mix classic RTS mechanics (base building, resource gathering, building an army and throwing it to the enemy) and put a dash of roguelite on top of it. Just like most roguelite, you hop from combat to combat while picking upgrades. Except this time, the upgrades are new building, new units to build, new upgrades to existing units... Your whole play style can be vastly different from one game to the other.
+
+And the game isn't shy of letting you do some very stupid builds. Army that self replicate until your framerate drops? That's the most basic broken build you can do !
+
+Even if you're not a huge RTS nerd, it's a game that can be interesting. It doesn't force you to know macro and be a RTS god, quite the contrary: there's in-game slow mode so you can take the time to do your decisions while everything is slowed down.
+
+image::rogue_screen.jpg[]
+
+The game would deserver to be known a bit more. Fun and original!
+
 === https://store.steampowered.com/app/1958220/WitchSpring_R/[Witchspring R]
 
 image::witchpsringr.jpg[]
